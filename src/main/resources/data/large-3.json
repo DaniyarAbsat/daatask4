@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    {"id": "t0", "duration": 4},
+    {"id": "t1", "duration": 3},
+    {"id": "t2", "duration": 6},
+    {"id": "t3", "duration": 2},
+    {"id": "t4", "duration": 5},
+    {"id": "t5", "duration": 4},
+    {"id": "t6", "duration": 3},
+    {"id": "t7", "duration": 1}
+  ],
+  "edges": [
+    {"from": "t0", "to": "t1"},
+    {"from": "t0", "to": "t2"},
+    {"from": "t1", "to": "t3"},
+    {"from": "t2", "to": "t4"},
+    {"from": "t3", "to": "t5"},
+    {"from": "t4", "to": "t5"},
+    {"from": "t5", "to": "t6"},
+    {"from": "t6", "to": "t7"}
+  ]
+}

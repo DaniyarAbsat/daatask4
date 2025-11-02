@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {"id": "A", "duration": 3},
+    {"id": "B", "duration": 5},
+    {"id": "C", "duration": 2},
+    {"id": "D", "duration": 4},
+    {"id": "E", "duration": 6}
+  ],
+  "edges": [
+    {"from": "A", "to": "B"},
+    {"from": "A", "to": "C"},
+    {"from": "B", "to": "D"},
+    {"from": "C", "to": "D"},
+    {"from": "D", "to": "E"}
+  ]
+}
